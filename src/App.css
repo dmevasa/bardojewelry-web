@@ -1,0 +1,63 @@
+/* put inside globals.css or index.css */
+.section-title{
+    position: relative;
+    color: #333;
+}
+.section-title::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -13px;
+  height:2.5px;
+  width: 65px;
+  border-radius: 2px;
+  background-color: #b5853b; /* gold-ish color */
+}
+
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  left:72px;
+
+  bottom: -13px;
+  height:2.5px;
+  width: 20px;
+  border-radius: 2px;
+  background-color: #b5853b; /* gold-ish color */
+}
+
+.swiper-button-prev-custom,
+.swiper-button-next-custom
+{
+  background-color: transparent;
+}
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+.animate-slideUp {
+  animation: slideUp 0.3s ease-out;
+}
+.custom-toast {
+  background-color: #ffffff !important;
+  border-radius: 10px !important;
+  font-family: "Poppins", sans-serif !important;
+  font-size: 14px !important;
+  color: #000000 !important;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1) !important;
+}
+
+.custom-toast-body {
+  font-weight: 500 !important;
+}
+
+.custom-toast-progress {
+  background: white !important;
+}
+
